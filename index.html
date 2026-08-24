@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Brew & Bean — Crafted Coffee. Cozy Moments. Handcrafted coffee, fresh pastries, and warm moments brewed just for you." />
+    <title>Brew &amp; Bean — Crafted Coffee. Cozy Moments.</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar injected here by js/script.js -->
+    <div id="navMount"></div>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-copy reveal">
+            <span class="hero-badge"><span class="dot"></span> Open now · Freshly brewed</span>
+            <h1>Your Daily Cup of Comfort.</h1>
+            <p class="lead">Handcrafted coffee, fresh pastries, and warm moments — brewed just for you.</p>
+            <div class="hero-actions">
+              <a href="menu.html" class="btn btn-primary">Explore Menu</a>
+              <a href="reservation.html" class="btn btn-secondary">Book a Table</a>
+            </div>
+          </div>
+          <div class="hero-art reveal">
+            <img src="https://images.pexels.com/photos/15801079/pexels-photo-15801079.jpeg?auto=compress&cs=tinysrgb&h=900&w=900" alt="Barista pouring latte art into a cup" />
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section class="section section-cream">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Why Brew &amp; Bean</span>
+            <h2>A Little Love in Every Cup</h2>
+            <p>From bean to brew, we obsess over the details so you can savour the moment.</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2S7 6 7 11a5 5 0 0 0 10 0c0-5-5-9-5-9z"/><path d="M12 11v4"/></svg>
+              </div>
+              <h3>Freshly Roasted</h3>
+              <p>Beans roasted in small batches every morning for peak flavour.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M16 10h2.5a2.5 2.5 0 0 1 0 5H16"/></svg>
+              </div>
+              <h3>Handcrafted Coffee</h3>
+              <p>Every drink is made by trained baristas who care about the craft.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg>
+              </div>
+              <h3>Cozy Atmosphere</h3>
+              <p>Warm lighting, soft music, and comfy corners made for lingering.</p>
+            </article>
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1 12H5L4 8z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg>
+              </div>
+              <h3>Fresh Daily Pastries</h3>
+              <p>Baked in-house every morning by our own pastry chefs.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- POPULAR MENU -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Most Loved</span>
+            <h2>Popular Picks on the Menu</h2>
+            <p>A taste of what's brewing. See the full menu for everything we serve.</p>
+          </div>
+          <div class="product-grid" id="popularGrid"></div>
+          <div class="center-actions">
+            <a href="menu.html" class="btn btn-outline">View Full Menu</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section section-dark">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Kind Words</span>
+            <h2>What Our Guests Say</h2>
+            <p>Thousands of regulars keep coming back. Here's why.</p>
+          </div>
+          <div class="testimonial-grid" id="testimonialGrid"></div>
+        </div>
+      </section>
+
+      <!-- COFFEE INSPIRATION (API feature) -->
+      <section class="section section-cream">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Coffee Inspiration</span>
+            <h2>Quote of the Moment</h2>
+            <p>A little wisdom to sip along with your coffee — fetched live from the web.</p>
+          </div>
+          <div class="quote-box reveal" id="quoteBox">
+            <div class="quote-loading">Brewing your quote</div>
+            <div class="quote-content" style="display:none"></div>
+            <button class="quote-refresh" id="quoteRefresh">Refresh quote</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER -->
+      <section class="section">
+        <div class="container">
+          <div class="newsletter reveal">
+            <h2>Join the Brew Club</h2>
+            <p>Subscribe for seasonal specials, new menu drops, and a free pastry on your birthday.</p>
+            <form class="newsletter-form" id="newsletterForm" novalidate>
+              <label for="newsEmail" class="sr-only" style="position:absolute;left:-9999px">Email address</label>
+              <input type="email" id="newsEmail" placeholder="you@example.com" required />
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+            <p class="form-msg" id="newsletterMsg" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer injected here by js/script.js -->
+    <div id="footerMount"></div>
+
+    <script type="module" src="/js/script.js"></script>
+    <script type="module" src="/js/home.js"></script>
+  </body>
+</html>

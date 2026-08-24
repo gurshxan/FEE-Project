@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Reserve a table at Brew & Bean — cozy seating, great coffee, warm moments." />
+    <title>Reservation · Brew &amp; Bean</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div id="navMount"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Book a Table</h1>
+          <p>Save your spot for a cozy moment. We'll have your table ready.</p>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span>/</span><span>Reservation</span>
+          </nav>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <!-- Success message (hidden until form validates) -->
+          <div class="form-success" id="reservationSuccess" role="status" aria-live="polite">
+            <div class="check" aria-hidden="true">✓</div>
+            <h2>Table Reserved!</h2>
+            <p id="successDetail"></p>
+            <button class="btn btn-outline" id="newReservation">Book Another Table</button>
+          </div>
+
+          <!-- Reservation form -->
+          <form class="form-card" id="reservationForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="resName">Full Name <span class="req">*</span></label>
+                <input type="text" id="resName" name="name" required autocomplete="name" />
+                <span class="field-error" id="errName"></span>
+              </div>
+              <div class="form-field">
+                <label for="resEmail">Email <span class="req">*</span></label>
+                <input type="email" id="resEmail" name="email" required autocomplete="email" />
+                <span class="field-error" id="errEmail"></span>
+              </div>
+              <div class="form-field">
+                <label for="resPhone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="resPhone" name="phone" required autocomplete="tel" placeholder="10-digit mobile number" />
+                <span class="field-error" id="errPhone"></span>
+              </div>
+              <div class="form-field">
+                <label for="resGuests">Number of Guests <span class="req">*</span></label>
+                <input type="number" id="resGuests" name="guests" min="1" max="20" required value="2" />
+                <span class="field-error" id="errGuests"></span>
+              </div>
+              <div class="form-field">
+                <label for="resDate">Date <span class="req">*</span></label>
+                <input type="date" id="resDate" name="date" required />
+                <span class="field-error" id="errDate"></span>
+              </div>
+              <div class="form-field">
+                <label for="resTime">Time <span class="req">*</span></label>
+                <input type="time" id="resTime" name="time" required />
+                <span class="field-error" id="errTime"></span>
+              </div>
+              <div class="form-field full">
+                <label for="resRequest">Special Request</label>
+                <textarea id="resRequest" name="request" placeholder="Window seat, birthday cake, high chair…"></textarea>
+              </div>
+            </div>
+            <div class="center-actions">
+              <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div id="footerMount"></div>
+
+    <script type="module" src="/js/script.js"></script>
+    <script type="module" src="/js/reservation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explore the full Brew & Bean menu — coffee, cold drinks, tea, pastries and desserts." />
+    <title>Menu · Brew &amp; Bean</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div id="navMount"></div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Our Menu</h1>
+          <p>Browse, search, and filter everything we brew and bake. Add your favourites to the cart as you go.</p>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span>/</span><span>Menu</span>
+          </nav>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <!-- Controls: search + category filters -->
+          <div class="menu-controls">
+            <div class="search-bar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+              <label for="menuSearch" class="sr-only" style="position:absolute;left:-9999px">Search menu</label>
+              <input type="search" id="menuSearch" placeholder="Search for a drink or pastry…" aria-label="Search menu" />
+            </div>
+            <div class="filter-row" id="filterRow" role="group" aria-label="Category filters"></div>
+          </div>
+
+          <p class="menu-meta" id="menuMeta" aria-live="polite"></p>
+
+          <!-- Items render here -->
+          <div class="product-grid" id="menuGrid"></div>
+
+          <!-- Empty state -->
+          <div class="no-items" id="noItems" style="display:none">
+            <div class="icon" aria-hidden="true">☕</div>
+            <h3>No items found</h3>
+            <p>Try a different search term or category.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footerMount"></div>
+
+    <script type="module" src="/js/script.js"></script>
+    <script type="module" src="/js/menu.js"></script>
+  </body>
+</html>
